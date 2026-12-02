@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Qt Creator
+.qtcreator/
+*.user
+*.user.*
+
+# C++ compiled files
+*.o
+*.out
+*.exe
+/main
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Editor cache
+.cache/
